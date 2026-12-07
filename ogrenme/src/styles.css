@@ -49,6 +49,31 @@ p {
   gap: 14px;
   min-height: 69px;
 }
+.topbar-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 4px 12px;
+}
+.page-link {
+  padding: 5px 8px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  color: #24466b;
+  background: white;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.page-link:hover {
+  background: #eef4fa;
+}
+.page-link:focus-visible {
+  outline: 2px solid #285e9d;
+  outline-offset: 2px;
+}
 .brand {
   display: flex;
   align-items: center;

@@ -289,7 +289,12 @@ export default function App() {
             </span>
             Grafik Atölyesi
           </div>
-          <span className="data-tag">Temsili veri</span>
+          <div className="topbar-actions">
+            <span className="data-tag">Temsili veri</span>
+            <a className="page-link" href={`${import.meta.env.BASE_URL}src/turkey.html`}>
+              Türkiye haritası
+            </a>
+          </div>
         </div>
       </header>
       <main className="page">
